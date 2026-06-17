@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gamfi People Platform — zamień strategię w codzienne działanie i mierzalny wynik</title>
+<meta name="description" content="Gamfi People Platform łączy HR i biznes w jednym systemie — z silnikiem zaangażowania, który zamienia strategię, cele i KPI w codzienne działania ludzi i mierzalne wyniki. ISO 27001:2022, 100+ klientów, od 2016.">
+<meta property="og:title" content="Gamfi People Platform — Ludzie > Procesy > Rezultaty">
+<meta property="og:description" content="Jeden system dla HR i biznesu, który zamienia strategię w codzienne działanie i mierzalny wynik.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","name":"Gamfi","url":"https://gamfi.com","foundingDate":"2016","sameAs":["https://www.linkedin.com/company/gamfi"],"description":"Gamfi People Platform łączy HR i biznes w jednym systemie, zamieniając strategię, cele i KPI w codzienne działania pracowników i mierzalne wyniki."},
+ {"@type":"WebSite","name":"Gamfi People Platform","url":"https://gamfi.com"},
+ {"@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"Czym jest Gamfi People Platform?","acceptedAnswer":{"@type":"Answer","text":"Gamfi People Platform to system, który łączy HR i biznes w jednym miejscu i zamienia strategię, cele oraz KPI w codzienne działania pracowników i mierzalne wyniki."}},
+  {"@type":"Question","name":"Czym Gamfi różni się od systemu HR lub LMS?","acceptedAnswer":{"@type":"Answer","text":"Gamfi nie administruje wyłącznie procesami HR — łączy HR i egzekucję biznesową z natywnym silnikiem zaangażowania, wykraczając poza zakres klasycznego HRIS czy LMS."}},
+  {"@type":"Question","name":"Jakie obszary obejmuje Gamfi?","acceptedAnswer":{"@type":"Answer","text":"Pięć obszarów: HR, Biznes, Wynagrodzenia i Total Reward, Doświadczenia pracownika oraz Baza, czyli bezpieczeństwo, integracje i compliance."}},
+  {"@type":"Question","name":"Czy Gamfi jest bezpieczny i zgodny z RODO?","acceptedAnswer":{"@type":"Answer","text":"Tak — Gamfi działa zgodnie z normą ISO 27001:2022 oraz RODO, z pełnym audit logiem i kontrolą dostępu opartą o role."}},
+  {"@type":"Question","name":"Jakie wyniki osiągają klienci Gamfi?","acceptedAnswer":{"@type":"Answer","text":"Przykłady: spadek wczesnej rotacji o 10 punktów procentowych w Decathlon, 92,37% pracowników realizujących min. 100% celów w UPC oraz wzrost wyników sprzedaży o 202% w Electrolux."}}
+ ]}
+]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --orange:#FF6F2F;--orange-hover:#E05520;--cyan:#00B6DF;--cyan-hover:#009BBF;
+    --black:#222222;--muted:#666666;--border:#D9D8D6;
+    --hr:#FCF3EB;--biznes:#E0F6FC;--exp:#E1F5E3;--baza:#EFF0FF;--pay:#FFF4E3;
+    --green:#21BC4B;--red:#EF4444;
+    --gradient:linear-gradient(90deg,#FEF1E6 0%,#FFFFFF 50%,#B0EAF8 100%);
+    --shadow:0 2px 12px rgba(0,0,0,0.06);--shadow-lg:0 8px 30px rgba(0,0,0,0.08);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Poppins',-apple-system,sans-serif;color:var(--black);line-height:1.55;background:#fff;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  a{text-decoration:none;color:inherit;cursor:pointer}
+  h1,h2,h3{line-height:1.15;letter-spacing:-0.01em}
+  .label{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--cyan);margin-bottom:12px}
+  .muted{color:var(--muted)}
+  .btn{display:inline-flex;align-items:center;gap:8px;border-radius:100px;font-family:inherit;font-weight:600;font-size:15px;padding:13px 26px;cursor:pointer;border:1.5px solid transparent;transition:.18s}
+  .btn-primary{background:var(--orange);color:#fff}.btn-primary:hover{background:var(--orange-hover)}
+  .btn-ghost{background:transparent;color:var(--black);border-color:var(--border)}.btn-ghost:hover{border-color:var(--black)}
+  .btn-cyan{background:var(--cyan);color:#fff}.btn-cyan:hover{background:var(--cyan-hover)}
+  .btn-sm{padding:10px 20px;font-size:14px}
+
+  .concept{background:var(--black);color:#fff;font-size:12.5px;text-align:center;padding:7px 16px}.concept b{color:var(--cyan)}
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+  nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{font-size:26px;font-weight:700;letter-spacing:-.02em;color:var(--black)}.logo span{color:var(--cyan)}
+  .navlinks{display:flex;gap:26px;align-items:center;font-size:15px;font-weight:500}
+  .navlinks a{padding:4px 0;border-bottom:2px solid transparent}
+  .navlinks a:hover{color:var(--cyan)}.navlinks a.active{color:var(--cyan);border-bottom-color:var(--cyan)}
+  .navcta{display:flex;gap:12px;align-items:center}
+  @media(max-width:980px){.navlinks{display:none}.navcta .btn-ghost{display:none}}
+  .crumb{font-size:13px;color:var(--muted);padding:18px 0 0}.crumb a:hover{color:var(--cyan)}
+
+  .hero{background:var(--gradient);padding:74px 0 30px}
+  .hero .eyebrow{font-size:14px;font-weight:600;color:var(--muted);margin-bottom:16px}
+  .hero .hero-kicker{font-size:24px;font-weight:700;color:var(--black);margin-bottom:10px}
+  .hero h1{font-size:64px;font-weight:700;max-width:920px;margin-bottom:22px;letter-spacing:-.02em}
+  .hero h1 .sep{color:var(--cyan)}
+  .hero p.sub{font-size:20px;color:var(--muted);max-width:660px;margin-bottom:30px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+  @media(max-width:700px){.hero .hero-kicker{font-size:18px}.hero h1{font-size:40px}.hero p.sub{font-size:17px}}
+
+  /* area selector */
+  .selector{background:var(--gradient);padding:8px 0 60px}
+  .selector .q{font-size:22px;font-weight:600;margin-bottom:6px}
+  .selector .qs{color:var(--muted);margin-bottom:22px}
+  .tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+  @media(max-width:900px){.tiles{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:520px){.tiles{grid-template-columns:1fr}}
+  .tile{border-radius:16px;padding:20px 18px;box-shadow:var(--shadow);transition:.18s;display:block;position:relative;min-height:150px}
+  .tile:hover{box-shadow:var(--shadow-lg);transform:translateY(-3px)}
+  .tile .tn{font-size:16px;font-weight:700;margin-bottom:6px}
+  .tile .td{font-size:12.5px;color:#555;margin-bottom:10px}
+  .tile .tc{font-size:12px;color:var(--muted);font-weight:600}
+  .tile .newdot{position:absolute;top:14px;right:14px;background:var(--orange);color:#fff;font-size:10px;font-weight:700;padding:3px 8px;border-radius:100px}
+  .t-hr{background:var(--hr)}.t-biz{background:var(--biznes)}.t-exp{background:var(--exp)}.t-pay{background:var(--pay)}.t-baza{background:var(--baza)}
+
+  .logos{padding:32px 0 6px;text-align:center}
+  .logos p{font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--muted);text-transform:uppercase;margin-bottom:18px}
+  .logo-row{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:center;align-items:center}
+  .logo-chip{font-size:16px;font-weight:700;color:#9aa0a6}
+
+  section.block{padding:68px 0}
+  .sec-head{max-width:740px;margin-bottom:30px}
+  .sec-head h2{font-size:34px;font-weight:700;margin-bottom:12px}
+  .sec-head p{font-size:17px;color:var(--muted)}
+  @media(max-width:700px){.sec-head h2{font-size:26px}}
+
+  .toggle-wrap{display:flex;flex-direction:column;align-items:center;gap:10px;margin:8px 0 36px}
+  .toggle-wrap .tlbl{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .toggle{display:inline-flex;background:#fff;border:1px solid var(--border);border-radius:100px;padding:6px;box-shadow:var(--shadow)}
+  .toggle button{border:none;background:none;font-family:inherit;font-size:15px;font-weight:600;padding:12px 32px;border-radius:100px;cursor:pointer;color:var(--muted);transition:.15s}
+  .toggle button.active{background:var(--cyan);color:#fff;box-shadow:0 3px 10px rgba(0,182,223,.35)}
+  .ocard.explore{display:flex;flex-direction:column;justify-content:center}
+  .ocard.explore .ic{background:rgba(255,255,255,.65)}
+
+  .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media(max-width:980px){.grid-4{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:1fr}}
+  @media(max-width:560px){.grid-4{grid-template-columns:1fr}}
+
+  .ocard{background:#fff;border:1px solid var(--border);border-radius:16px;padding:24px;box-shadow:var(--shadow);transition:.18s;position:relative;overflow:hidden;display:block}
+  .ocard:hover{box-shadow:var(--shadow-lg);transform:translateY(-3px);border-color:#c7e9f3}
+  .ocard .ic{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:16px;background:var(--biznes)}
+  .ocard .area-tag{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:6px}
+  .ocard h3{font-size:18px;font-weight:600;margin-bottom:8px}
+  .ocard p{font-size:14px;color:var(--muted);margin-bottom:16px}
+  .ocard .stat{font-size:24px;font-weight:700}.ocard .stat small{display:block;font-size:12px;font-weight:500;color:var(--muted);margin-top:2px}
+  .ocard .link{font-size:14px;font-weight:600;color:var(--cyan);margin-top:14px;display:inline-block}
+  .badge-new{position:absolute;top:14px;right:14px;background:var(--orange);color:#fff;font-size:11px;font-weight:600;padding:4px 10px;border-radius:100px}
+  .group-head{display:flex;align-items:baseline;gap:12px;margin:34px 0 16px;padding-bottom:10px;border-bottom:1px solid var(--border)}
+  .group-head h3{font-size:22px;font-weight:700}
+  .group-head span{font-size:13px;color:var(--muted)}
+  .group-head .gl{margin-left:auto;font-size:13px;font-weight:600;color:var(--cyan)}
+  @media(max-width:560px){.group-head{flex-wrap:wrap}.group-head .gl{margin-left:0}}
+
+  .pay-band{background:var(--black);color:#fff;border-radius:24px;padding:46px 42px;display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap}
+  .pay-band .label{color:var(--cyan)}.pay-band h2{font-size:30px;font-weight:700;max-width:620px;margin-bottom:10px}
+  .pay-band p{color:#c9ccd1;max-width:560px;font-size:16px}
+  @media(max-width:700px){.pay-band{padding:32px 24px}.pay-band h2{font-size:23px}}
+
+  .areas{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+  @media(max-width:860px){.areas{grid-template-columns:1fr}}
+  .area{border-radius:16px;padding:28px;box-shadow:var(--shadow);display:block;transition:.18s}
+  .area:hover{box-shadow:var(--shadow-lg);transform:translateY(-3px)}
+  .area h3{font-size:21px;font-weight:700;margin-bottom:6px}.area>p{font-size:15px;color:#444;margin-bottom:18px}
+  .mods{display:flex;flex-wrap:wrap;gap:8px}
+  .mod{background:rgba(255,255,255,.72);border:1px solid rgba(0,0,0,.06);font-size:13px;font-weight:500;padding:7px 13px;border-radius:100px}
+  .area.full{grid-column:1 / -1;background:var(--baza)}
+  .a-hr{background:var(--hr)}.a-biz{background:var(--biznes)}.a-exp{background:var(--exp)}.a-pay{background:var(--pay)}.a-baza{background:var(--baza)}
+
+  .stats{background:var(--baza);border-radius:24px;padding:38px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;text-align:center}
+  @media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr);padding:26px}}
+  .stats .n{font-size:34px;font-weight:700}.stats .t{font-size:14px;color:var(--muted);margin-top:4px}
+
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media(max-width:860px){.quotes{grid-template-columns:1fr}}
+  .quote{background:#fff;border:1px solid var(--border);border-radius:16px;padding:26px;box-shadow:var(--shadow)}
+  .quote .big{font-size:28px;font-weight:700;color:var(--cyan);margin-bottom:12px}
+  .quote p{font-size:15px;color:#333;margin-bottom:18px}.quote .who{font-size:14px;font-weight:600}
+  .quote .who small{display:block;font-weight:500;color:var(--muted);font-size:13px}
+
+  /* value ladder (detail) */
+  .det-hero{padding:30px 0 10px}
+  .det-hero h1{font-size:42px;font-weight:700;max-width:820px;margin:8px 0 16px}
+  .det-hero p.lead{font-size:19px;color:var(--muted);max-width:680px}
+  @media(max-width:700px){.det-hero h1{font-size:30px}}
+  .vsec{padding:30px 0;border-top:1px solid #f0f0ee}
+  .vsec.cost{background:#fff}
+  .coststmt{font-size:21px;font-weight:500;color:var(--black);max-width:760px;line-height:1.45;border-left:3px solid var(--orange);padding-left:18px}
+  .coststmt .hl{color:var(--orange);font-weight:700}
+  .pov{background:var(--baza);border-radius:16px;padding:30px 32px}
+  .pov p{font-size:22px;font-weight:600;max-width:760px;line-height:1.4}
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:860px){.pillars{grid-template-columns:1fr}}
+  .pillar{background:#fff;border:1px solid var(--border);border-radius:16px;padding:24px;box-shadow:var(--shadow)}
+  .pillar h4{font-size:17px;font-weight:600;margin-bottom:14px}
+  .ba{display:flex;align-items:center;gap:8px;font-size:13px}
+  .ba .before{color:var(--muted);text-decoration:line-through}
+  .ba .arrow{color:var(--cyan);font-weight:700}
+  .ba .after{color:var(--black);font-weight:600}
+  .split{display:grid;grid-template-columns:1.3fr 1fr;gap:26px;align-items:start}
+  @media(max-width:860px){.split{grid-template-columns:1fr}}
+  .panel{background:#fff;border:1px solid var(--border);border-radius:16px;padding:24px;box-shadow:var(--shadow)}
+  .aside-stat{background:var(--black);color:#fff;border-radius:16px;padding:24px;margin-bottom:16px}
+  .aside-stat .n{font-size:38px;font-weight:700;color:var(--cyan)}.aside-stat .t{color:#c9ccd1;font-size:14px;margin-top:4px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{background:#fff;border:1px solid var(--border);border-radius:100px;padding:7px 14px;font-size:13px;font-weight:500}
+  .personas{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:860px){.personas{grid-template-columns:1fr}}
+  .persona{border:1px solid var(--border);border-radius:14px;padding:18px}
+  .persona b{font-size:14px}.persona p{font-size:13.5px;color:var(--muted);margin-top:4px}
+  details.faq{border:1px solid var(--border);border-radius:12px;padding:0;margin-bottom:10px;overflow:hidden}
+  details.faq summary{padding:16px 20px;font-weight:600;font-size:15px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:'+';color:var(--cyan);font-size:20px;font-weight:700}
+  details.faq[open] summary::after{content:'–'}
+  details.faq .a{padding:0 20px 18px;color:var(--muted);font-size:14.5px}
+
+  /* product preview */
+  .prodwrap{display:grid;grid-template-columns:240px 1fr;border:1px solid var(--border);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+  @media(max-width:760px){.prodwrap{grid-template-columns:1fr}}
+  .prodside{background:#fafafa;border-right:1px solid var(--border);padding:18px}
+  .prodside .h{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:6px 0 10px}
+  .fitem{display:block;width:100%;text-align:left;border:none;background:none;font-family:inherit;font-size:14px;color:var(--black);padding:9px 12px;border-radius:8px;cursor:pointer;margin-bottom:2px;transition:.12s}
+  .fitem:hover{background:#f0f0ee}.fitem.active{background:var(--cyan);color:#fff;font-weight:600}
+  .fitem .cnt{float:right;color:#aaa;font-size:12px}.fitem.active .cnt{color:#e6f8fd}
+  .prodmain{padding:18px 20px}
+  .prodbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+  .prodbar input{flex:1;min-width:160px;border:1px solid var(--border);border-radius:8px;padding:10px 14px;font-family:inherit;font-size:14px}
+  .stfilter{display:flex;gap:6px;flex-wrap:wrap}
+  .stbtn{border:1px solid var(--border);background:#fff;border-radius:100px;padding:7px 13px;font-size:12.5px;font-family:inherit;cursor:pointer;font-weight:500}
+  .stbtn.active{background:var(--black);color:#fff;border-color:var(--black)}
+  table.docs{width:100%;border-collapse:collapse;font-size:13.5px}
+  table.docs th{text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);padding:8px 10px;border-bottom:1px solid var(--border)}
+  table.docs td{padding:11px 10px;border-bottom:1px solid #f2f2f0;vertical-align:middle}
+  table.docs tr:hover td{background:#fafdff}
+  .tname{font-weight:600}.ttype{font-size:11px;text-transform:uppercase;color:var(--muted);background:#f2f2f0;padding:3px 8px;border-radius:6px;font-weight:600}
+  .badge{font-size:11.5px;font-weight:600;padding:4px 10px;border-radius:100px;display:inline-block;white-space:nowrap}
+  .b-open{background:#e3f7ea;color:#138a36}.b-target{background:#e0f6fc;color:#0090b5}.b-na{background:#fde8e8;color:#c23030}
+  .sync{font-size:10px;font-weight:700;color:var(--orange);margin-left:6px}
+  .prodempty{padding:30px;text-align:center;color:var(--muted)}.prodcount{font-size:13px;color:var(--muted);margin-top:12px}
+
+  .final{text-align:center;padding:74px 0}.final h2{font-size:38px;font-weight:700;margin-bottom:14px}
+  .final p{font-size:18px;color:var(--muted);margin-bottom:28px}
+  .contact{margin-top:30px;font-size:14px;color:var(--muted)}.contact b{color:var(--black)}
+
+  footer{background:var(--black);color:#c9ccd1;padding:50px 0 26px;font-size:14px}
+  footer .logo{color:#fff}.footer .logo span{color:var(--cyan)}
+  .fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px;margin:30px 0}
+  @media(max-width:760px){.fgrid{grid-template-columns:1fr 1fr}}
+  footer h4{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:14px}
+  footer ul{list-style:none}footer li{margin-bottom:9px}footer a:hover{color:#fff}
+  .fbottom{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px}
+
+  .whybox{background:var(--gradient);border-radius:24px;padding:46px 42px}
+  .whygrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:26px}
+  @media(max-width:860px){.whygrid{grid-template-columns:1fr}}
+  .whyitem{display:flex;gap:14px}
+  .whyn{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:var(--cyan);color:#fff;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+  .whyitem b{font-size:15px;font-weight:600}
+  .whyitem p{font-size:14px;color:var(--muted);margin-top:2px}
+  #gate{position:fixed;inset:0;z-index:9999;background:var(--gradient);display:flex;align-items:center;justify-content:center;padding:24px}
+  #gate.hidden{display:none}
+  #gate .card{background:#fff;border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow-lg);padding:40px 36px;max-width:380px;width:100%;text-align:center}
+  #gate .logo{font-size:30px;font-weight:700;color:var(--black);margin-bottom:8px}
+  #gate .logo span{color:var(--cyan)}
+  #gate p{color:var(--muted);font-size:14px;margin-bottom:20px}
+  #gate input{width:100%;border:1px solid var(--border);border-radius:8px;padding:12px 14px;font-family:inherit;font-size:15px;margin-bottom:12px}
+  #gate button{width:100%;justify-content:center}
+  #gate .err{color:var(--red);font-size:13px;margin-top:10px;display:none}
+  /* AI assistant */
+  .spk{flex:0 0 auto;vertical-align:-2px}
+  .ai-pill{display:inline-flex;align-items:center;gap:7px;background:linear-gradient(90deg,#00B6DF,#FF6F2F);color:#fff;border:none;border-radius:100px;font-family:inherit;font-weight:600;font-size:14px;padding:9px 15px;cursor:pointer;transition:.18s}
+  .ai-pill:hover{filter:brightness(1.05);box-shadow:0 4px 14px rgba(0,182,223,.3)}
+  .ai-badge{display:inline-flex;align-items:center;gap:7px;background:linear-gradient(90deg,rgba(0,182,223,.14),rgba(255,111,47,.14));color:var(--cyan-hover);border:1px solid rgba(0,182,223,.25);border-radius:100px;font-size:13px;font-weight:600;padding:7px 14px;margin-bottom:18px;cursor:pointer;transition:.18s}
+  .ai-badge:hover{border-color:var(--cyan)}
+  .fab{position:fixed;right:24px;bottom:24px;z-index:8000;display:inline-flex;align-items:center;gap:9px;background:linear-gradient(90deg,#FF6F2F,#00B6DF);color:#fff;border:none;border-radius:100px;font-family:inherit;font-weight:600;font-size:15px;padding:14px 22px;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.18);transition:.18s}
+  .fab:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(0,0,0,.24)}
+  .fab .dotpulse{width:8px;height:8px;border-radius:50%;background:#fff;animation:pulse 1.8s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.6)}70%{box-shadow:0 0 0 10px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+  .ai-backdrop{position:fixed;inset:0;background:rgba(20,20,30,.45);backdrop-filter:blur(2px);z-index:8500;opacity:0;pointer-events:none;transition:.2s}
+  .ai-backdrop.open{opacity:1;pointer-events:auto}
+  .ai-drawer{position:fixed;top:0;right:0;height:100%;width:440px;max-width:92vw;background:#fff;z-index:8600;box-shadow:-12px 0 40px rgba(0,0,0,.18);transform:translateX(100%);transition:transform .28s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column}
+  .ai-drawer.open{transform:none}
+  .ai-head{background:linear-gradient(90deg,#00B6DF,#FF6F2F);color:#fff;padding:20px 22px;display:flex;align-items:center;gap:12px}
+  .ai-head .t{font-weight:700;font-size:17px;display:flex;align-items:center;gap:8px}
+  .ai-head .s{font-size:12.5px;opacity:.92;margin-top:2px}
+  .ai-head .x{margin-left:auto;background:rgba(255,255,255,.22);border:none;color:#fff;width:32px;height:32px;border-radius:50%;font-size:20px;line-height:1;cursor:pointer}
+  .ai-body{flex:1;overflow-y:auto;padding:20px;background:#fafbff;display:flex;flex-direction:column;gap:12px}
+  .ai-msg{max-width:90%;font-size:14px;line-height:1.5;padding:12px 15px;border-radius:14px}
+  .ai-bot{background:#fff;border:1px solid var(--border);border-bottom-left-radius:4px;box-shadow:var(--shadow)}
+  .ai-user{align-self:flex-end;background:var(--cyan);color:#fff;border-bottom-right-radius:4px}
+  .ai-suggest{display:flex;flex-wrap:wrap;gap:8px}
+  .ai-chip{background:#fff;border:1px solid var(--border);border-radius:100px;padding:8px 13px;font-size:13px;font-weight:500;cursor:pointer;color:var(--black);text-align:left}
+  .ai-chip:hover{border-color:var(--cyan);color:var(--cyan)}
+  .ai-rec{display:block;margin-top:12px;border:1px solid var(--border);border-radius:12px;padding:13px 15px;background:var(--baza)}
+  .ai-rec b{font-size:14px}.ai-rec .go{font-size:13px;font-weight:600;color:var(--cyan);margin-top:6px;display:inline-block}
+  .ai-foot{border-top:1px solid var(--border);padding:14px;display:flex;gap:8px;background:#fff}
+  .ai-foot input{flex:1;border:1px solid var(--border);border-radius:100px;padding:11px 16px;font-family:inherit;font-size:14px}
+  .ai-foot button{border:none;background:var(--orange);color:#fff;border-radius:50%;width:44px;height:44px;cursor:pointer;font-size:18px;flex:0 0 auto}
+  .ai-typing{display:flex;gap:5px;align-items:center}
+  .ai-typing span{width:7px;height:7px;border-radius:50%;background:#bbb;animation:blink 1.2s infinite}
+  .ai-typing span:nth-child(2){animation-delay:.2s}.ai-typing span:nth-child(3){animation-delay:.4s}
+  @keyframes blink{0%,60%,100%{opacity:.3}30%{opacity:1}}
+  .ai-disc{font-size:11px;color:var(--muted);text-align:center;padding:10px 14px 0;background:#fff}
+  @media(max-width:560px){.fab .lbl{display:none}.fab{padding:16px}}
+  .view{display:none}.view.active{display:block;animation:fade .3s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="gate"><div class="card">
+  <div class="logo">gamfi<span>.</span></div>
+  <p>Dostęp do prototypu jest chroniony. Wpisz hasło, aby kontynuować.</p>
+  <input id="gpw" type="password" placeholder="Hasło" autocomplete="off">
+  <button class="btn btn-primary" id="gbtn">Wejdź</button>
+  <div class="err" id="gerr">Nieprawidłowe hasło. Spróbuj ponownie.</div>
+</div></div>
+<script>
+(function(){var P="webgpp2026";var g=document.getElementById('gate'),i=document.getElementById('gpw'),b=document.getElementById('gbtn'),e=document.getElementById('gerr');
+function tryit(){if(i.value===P){g.classList.add('hidden');document.body.style.overflow='';}else{e.style.display='block';i.value='';i.focus();}}
+b.onclick=tryit;i.addEventListener('keydown',function(ev){if(ev.key==='Enter')tryit();});
+document.body.style.overflow='hidden';setTimeout(function(){i.focus();},50);})();
+</script>
+<div class="concept">Prototyp v2 — <b>wejście po obszarze</b> + warstwa value-based. Klikaj kafle obszarów, przełącznik Po obszarze/Po celu, karty i FAQ.</div>
+
+<header><div class="wrap"><nav>
+  <a href="#/" class="logo">gamfi<span>.</span></a>
+  <div class="navlinks">
+    <a href="#/rozwiazania" data-nav="rozwiazania">Rozwiązania</a>
+    <a href="#/platforma" data-nav="platforma">Platforma</a>
+    <a href="#/r/jawnosc-plac" data-nav="pay">Jawność płac</a>
+    <a href="#/dlaczego" data-nav="dlaczego">Dlaczego Gamfi?</a>
+    <a href="#/cennik" data-nav="cennik">Cennik</a>
+  </div>
+  <div class="navcta">
+    <button class="ai-pill" id="aiNav"><svg class="spk" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2l1.6 5.4L19 9l-5.4 1.6L12 16l-1.6-5.4L5 9l5.4-1.6z"/></svg>Gamfi AI</button>
+    <a href="#/cennik" class="btn btn-primary btn-sm">Umów spotkanie demo</a>
+  </div>
+</nav></div></header>
+
+<!-- HOME -->
+<div class="view" id="v-home">
+  <section class="hero"><div class="wrap">
+    <p class="eyebrow">Gamfi People Platform</p>
+    <span class="ai-badge" id="aiHeroBadge"><svg class="spk" viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M12 2l1.6 5.4L19 9l-5.4 1.6L12 16l-1.6-5.4L5 9l5.4-1.6z"/></svg>Wspierane przez AI · poznaj Gamfi AI</span>
+    <p class="hero-kicker">Zamień strategię w codzienne działanie</p>
+    <h1>Ludzie <span class="sep">&gt;</span> Procesy <span class="sep">&gt;</span> Rezultaty</h1>
+    <p class="sub">Łączymy HR i biznes w jednym systemie — z silnikiem zaangażowania, który sprawia, że priorytety firmy stają się realnymi działaniami zespołów.</p>
+    <div class="hero-cta">
+      <a href="#/cennik" class="btn btn-primary">Umów spotkanie demo</a>
+      <a href="#sel" class="btn btn-ghost">W jakim obszarze szukasz?</a>
+    </div>
+  </div></section>
+
+  <section class="selector" id="sel"><div class="wrap">
+    <p class="q">W jakim obszarze szukasz?</p>
+    <p class="qs">Wejdź przez obszar produktu — albo niżej przełącz na widok po celu.</p>
+    <div class="tiles" id="area-tiles"></div>
+  </div></section>
+
+  <div class="logos wrap">
+    <p>Zaufały nam czołowe firmy w Polsce i regionie</p>
+    <div class="logo-row">
+      <span class="logo-chip">Danone</span><span class="logo-chip">Bosch</span><span class="logo-chip">Decathlon</span>
+      <span class="logo-chip">T·Mobile</span><span class="logo-chip">BSH</span><span class="logo-chip">Media Markt</span>
+      <span class="logo-chip">UNIQA</span><span class="logo-chip">Veolia</span><span class="logo-chip">Play</span>
+      <span class="logo-chip">Warta</span><span class="logo-chip">Holcim</span><span class="logo-chip">EFL</span>
+    </div>
+  </div>
+
+  <section class="block wrap">
+    <div class="sec-head"><p class="label">Eksplorator rozwiązań</p><h2>Od czego zaczynamy?</h2>
+      <p>Przeglądaj rozwiązania pogrupowane po obszarze albo po celu biznesowym.</p></div>
+    <div class="toggle-wrap"><span class="tlbl">Przeglądaj</span><div class="toggle"><button id="tg-obszar" class="active">Po obszarze</button><button id="tg-cel">Po celu</button></div></div>
+    <div id="explorer"></div>
+  </section>
+
+  <section class="block wrap" style="padding-top:0"><div class="pay-band">
+    <div><p class="label">Nowość · Obszar Wynagrodzeń</p>
+      <h2>Dyrektywa UE o jawności wynagrodzeń już obowiązuje. Bądź gotowy.</h2>
+      <p>Widełki, kaskada budżetu podwyżek, audyt płac i raporty luki płacowej (GPG) — z pełnym audit logiem dla compliance.</p></div>
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <a href="#/r/jawnosc-plac" class="btn btn-cyan">Poznaj rozwiązanie</a>
+      <a href="#/cennik" class="btn btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.4)">Umów konsultację</a></div>
+  </div></section>
+
+  <section class="block wrap">
+    <div class="sec-head"><p class="label">Jedna platforma, pięć obszarów</p><h2>Złóż swoją platformę z klocków</h2>
+      <p>Łącz moduły dowolnie. Wdrażaj etapami — zacznij od najpilniejszego obszaru.</p></div>
+    <div class="areas" id="home-areas"></div>
+  </section>
+
+  <section class="block wrap" style="padding-top:0"><div class="stats">
+    <div><div class="n">NPS 68</div><div class="t">ocena klientów</div></div>
+    <div><div class="n">100+</div><div class="t">klientów enterprise</div></div>
+    <div><div class="n">od 2016</div><div class="t">na rynku</div></div>
+    <div><div class="n">ISO 27001:2022</div><div class="t">bezpieczeństwo informacji</div></div>
+  </div></section>
+
+  <div id="why-home"></div>
+
+  <section class="block wrap"><div class="sec-head"><p class="label">Dowód, nie obietnice</p><h2>Wyniki, które zostają w liczbach</h2></div>
+    <div class="quotes">
+      <div class="quote"><div class="big">5/5</div><p>„Życzyłabym sobie, aby każde rozwiązanie IT wdrażało się tak płynnie jak Gamfi. Satysfakcja kandydatów to perfekcyjne 5/5."</p><div class="who">Katarzyna Mączka<small>Head of HR, Danone</small></div></div>
+      <div class="quote"><div class="big">92,37%</div><p>„Angażująca formuła powiązana z rywalizacją o najlepsze wyniki wsparła realizację ambitnych celów, które sobie stawialiśmy."</p><div class="who">Zespół sprzedaży<small>UPC</small></div></div>
+      <div class="quote"><div class="big">−10 pp</div><p>„Gamfi zautomatyzowało powtarzalną część wdrożenia, odciążyło HR i wniosło realną wartość dla biznesu."</p><div class="who">Olga Niezgoda<small>Head of TA &amp; Development, Decathlon</small></div></div>
+    </div></section>
+</div>
+
+<!-- ROZWIĄZANIA -->
+<div class="view" id="v-rozwiazania">
+  <div class="wrap crumb"><a href="#/">Start</a> / Rozwiązania</div>
+  <section class="block wrap" style="padding-top:28px">
+    <div class="sec-head"><p class="label">Rozwiązania</p><h2>Od czego zaczynamy?</h2>
+      <p>Przełącz widok: po obszarze produktu albo po celu biznesowym.</p></div>
+    <div class="toggle-wrap"><span class="tlbl">Przeglądaj</span><div class="toggle"><button id="tg2-obszar" class="active">Po obszarze</button><button id="tg2-cel">Po celu</button></div></div>
+    <div id="explorer2"></div>
+  </section>
+</div>
+
+<!-- PLATFORMA -->
+<div class="view" id="v-platforma">
+  <div class="wrap crumb"><a href="#/">Start</a> / Platforma</div>
+  <section class="block wrap" style="padding-top:28px">
+    <div class="sec-head"><p class="label">Jedna platforma, pięć obszarów</p><h2>Architektura produktu</h2>
+      <p>Obszary HR, Biznes i Wynagrodzeń łączysz dowolnie; Obszar Doświadczeń wzmacnia wybraną kombinację; Baza jest zawsze obecna.</p></div>
+    <div class="areas" id="all-areas"></div>
+  </section>
+</div>
+
+<!-- DETAIL -->
+<div class="view" id="v-detail"><div id="detail-content"></div></div>
+
+<!-- PRODUKT: BAZA WIEDZY -->
+<div class="view" id="v-produkt-baza">
+  <div class="wrap crumb"><a href="#/">Start</a> / <a href="#/o/exp">Obszar Doświadczeń</a> / Podgląd: Baza wiedzy</div>
+  <section class="block wrap" style="padding-top:22px">
+    <div class="sec-head" style="margin-bottom:22px"><p class="label">Podgląd produktu · na żywo</p>
+      <h2>Baza wiedzy — tak działa w panelu</h2>
+      <p>Klikaj foldery, wpisuj w wyszukiwarkę i filtruj po statusie. Dane demonstracyjne z prototypu.</p></div>
+    <div class="prodwrap">
+      <div class="prodside"><div class="h">Foldery</div><div id="folderList"></div></div>
+      <div class="prodmain">
+        <div class="prodbar"><input id="docSearch" type="text" placeholder="Szukaj po tytule lub tagu…"><div class="stfilter" id="statusFilter"></div></div>
+        <table class="docs"><thead><tr><th>Nazwa</th><th>Typ</th><th>Folder</th><th>Status</th><th>Autor</th></tr></thead><tbody id="docRows"></tbody></table>
+        <div class="prodcount" id="docCount"></div>
+      </div>
+    </div>
+    <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap">
+      <a href="#/r/baza-wiedzy" class="btn btn-ghost">Rozwiązanie: Baza wiedzy i compliance</a>
+      <a href="#/cennik" class="btn btn-primary">Umów spotkanie demo</a></div>
+  </section>
+</div>
+
+<!-- DLACZEGO -->
+<div class="view" id="v-dlaczego">
+  <div class="wrap crumb"><a href="#/">Start</a> / Dlaczego Gamfi?</div>
+  <section class="block wrap" style="padding-top:28px">
+    <div style="background:var(--gradient);border-radius:24px;padding:50px 42px">
+      <p class="label">The Gamfi Way</p>
+      <h2 style="font-size:34px;font-weight:700;max-width:640px">Samo narzędzie nic nie zmieni. Liczy się metoda.</h2>
+      <p class="muted" style="max-width:660px;margin-top:12px">Nasze sprawdzone podejście zamienia strategię, cele i KPI w spójne, mierzalne działania setek i tysięcy pracowników — łącząc technologię, proces i kompleksowe wsparcie.</p>
+      <div class="grid-3" style="margin-top:32px">
+        <div><div class="label">01</div><h3 style="font-size:18px">Strategia umiera w arkuszach</h3><p class="muted" style="font-size:14.5px">Przenosimy ją do codziennych działań ludzi — tam, gdzie naprawdę powstaje wynik.</p></div>
+        <div><div class="label">02</div><h3 style="font-size:18px">Wynik to proces, nie zryw</h3><p class="muted" style="font-size:14.5px">Wdrażasz, rozwijasz i prowadzisz ludzi w stałym rytmie, a nie jednorazową kampanią.</p></div>
+        <div><div class="label">03</div><h3 style="font-size:18px">Aktywujemy zachowania, nie tylko cele</h3><p class="muted" style="font-size:14.5px">Wzmacniamy konkretne działania, które realnie przekładają się na KPI.</p></div>
+        <div><div class="label">04</div><h3 style="font-size:18px">Grywalizacja angażuje całą stawkę</h3><p class="muted" style="font-size:14.5px">Ligi, turnieje i pojedynki wciągają nie tylko top performerów, ale i środek zespołu.</p></div>
+        <div><div class="label">05</div><h3 style="font-size:18px">HR i biznes w jednym systemie</h3><p class="muted" style="font-size:14.5px">Jedno źródło danych i jeden język celów zamiast rozjechanych narzędzi.</p></div>
+        <div><div class="label">06</div><h3 style="font-size:18px">Prowadzimy proces, nie sprzedajemy narzędzia</h3><p class="muted" style="font-size:14.5px">Mapujemy priorytety, projektujemy proces i narrację — wsparcie end-to-end u Twojego boku.</p></div>
+        <div><div class="label">07</div><h3 style="font-size:18px">Mierzymy to, co działa</h3><p class="muted" style="font-size:14.5px">Korelujemy działania z wynikiem i świadomie wzmacniamy to, co przynosi efekt.</p></div>
+        <div><div class="label">08</div><h3 style="font-size:18px">Bezpieczeństwo bez kompromisów</h3><p class="muted" style="font-size:14.5px">ISO 27001:2022, RODO i pełny audit log w standardzie, z kontrolą dostępu opartą o role.</p></div>
+        <div><div class="label">09</div><h3 style="font-size:18px">Sprawdzeni w skali enterprise</h3><p class="muted" style="font-size:14.5px">100+ firm od 2016 roku i NPS 68 — m.in. Danone, Bosch, Decathlon i T-Mobile.</p></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- CENNIK -->
+<div class="view" id="v-cennik">
+  <div class="wrap crumb"><a href="#/">Start</a> / Cennik</div>
+  <section class="block wrap" style="padding-top:28px">
+    <div class="sec-head"><p class="label">Wycena dopasowana</p><h2>Powiedz nam, co chcesz osiągnąć</h2>
+      <p>Gamfi jest modułowe — cena zależy od wybranych obszarów i skali. Wybierz kluczową potrzebę, a przygotujemy ofertę.</p></div>
+    <div class="grid-3" id="needs-list"></div>
+    <div style="margin-top:28px;display:flex;gap:14px;flex-wrap:wrap">
+      <a href="#/cennik" class="btn btn-primary">Umów spotkanie demo</a>
+      <a href="#/rozwiazania" class="btn btn-ghost">Najpierw zobacz rozwiązania</a></div>
+  </section>
+</div>
+
+<section class="final wrap" id="global-cta">
+  <p class="label" style="text-align:center">Porozmawiajmy</p>
+  <h2>Zobacz Gamfi w działaniu</h2>
+  <p>Krótkie spotkanie online, na którym pokażemy platformę dopasowaną do Twojego priorytetu.</p>
+  <a href="#/cennik" class="btn btn-primary">Umów spotkanie demo</a>
+  <div class="contact"><b>Patryk Kaput</b> · Head of GTM · +48 606 851 299 · patryk.kaput@gamfi.com · gamfi.com</div>
+</section>
+
+<footer><div class="wrap">
+  <a href="#/" class="logo">gamfi<span>.</span></a>
+  <div class="fgrid">
+    <div><h4>Platforma</h4><ul id="foot-areas"></ul></div>
+    <div><h4>Rozwiązania</h4><ul id="foot-solutions"></ul></div>
+    <div><h4>Zasoby</h4><ul><li><a href="#/">Case studies</a></li><li><a href="#/">Blog</a></li><li><a href="#/">Webinary</a></li><li><a href="#/produkt/baza-wiedzy">Podgląd produktu</a></li></ul></div>
+    <div><h4>Firma</h4><ul><li><a href="#/dlaczego">Dlaczego Gamfi?</a></li><li><a href="#/cennik">Cennik</a></li><li><a href="#/cennik">Kontakt</a></li></ul></div>
+  </div>
+  <div class="fbottom"><span>© 2026 Gamfi. Koncepcja wizualna — klikalny prototyp v2.</span><span>ISO 27001:2022 · RODO</span></div>
+</div></footer>
+
+<button class="fab" id="aiFab"><span class="dotpulse"></span><svg class="spk" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 2l1.6 5.4L19 9l-5.4 1.6L12 16l-1.6-5.4L5 9l5.4-1.6z"/></svg><span class="lbl">Zapytaj Gamfi AI</span></button>
+<div class="ai-backdrop" id="aiBack"></div>
+<aside class="ai-drawer" id="aiDrawer" aria-label="Gamfi AI">
+  <div class="ai-head">
+    <svg class="spk" viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M12 2l1.6 5.4L19 9l-5.4 1.6L12 16l-1.6-5.4L5 9l5.4-1.6z"/></svg>
+    <div><div class="t">Gamfi AI</div><div class="s">Asystent, który prowadzi do właściwego rozwiązania</div></div>
+    <button class="x" id="aiClose" title="Zamknij">×</button>
+  </div>
+  <div class="ai-body" id="aiBody"></div>
+  <div class="ai-disc">Podgląd koncepcyjny — odpowiedzi demonstracyjne.</div>
+  <div class="ai-foot"><input id="aiInput" placeholder="Zapytaj o wynik, który chcesz osiągnąć…" autocomplete="off"><button id="aiSend" title="Wyślij">→</button></div>
+</aside>
+
+<script>
+const AREA_ORDER=["hr","biznes","pay","exp","baza"];
+const AREAS={
+  hr:{name:"Obszar HR",cls:"a-hr",tcls:"t-hr",lc:"var(--orange)",tag:"Zarządzaj całym cyklem życia pracownika",
+    desc:"Od decyzji o zatrudnieniu po pożegnanie — bez chaosu i ręcznego pilnowania.",
+    mods:["Preboarding","Onboarding","Szkolenia i rozwój","Zaangażowanie i feedback","Offboarding i retencja","Kompetencje","Macierz 9-box","Talent marketplace","Ścieżka kariery","Struktura organizacyjna","People Finder","Transfery pracowników","Marketplace szkoleń","Wydarzenia live","Webinary + waitlist","Integracja Moodle"]},
+  biznes:{name:"Obszar Biznes",cls:"a-biz",tcls:"t-biz",lc:"var(--cyan)",tag:"Zamień cele w codzienną egzekucję",
+    desc:"Cele, rywalizacja i performance, które utrzymują zespoły na priorytetach.",
+    mods:["Cele i wyniki","Wyzwania i rywalizacja","Pojedynki","Turnieje","Ladder","Liga","Championship","Leaderboard","Oceny 360°","Kalibracja ocen","Plany naprawcze (PIP)","Rozwój wspierający wyniki"]},
+  pay:{name:"Obszar Wynagrodzeń · Total Reward",cls:"a-pay",tcls:"t-pay",lc:"var(--orange)",tag:"Płać sprawiedliwie i zgodnie z prawem",isNew:true,
+    desc:"Total reward, jawność płac i compliance — odpowiedź na dyrektywę UE 2023/970.",
+    mods:["Kafeteria i nagrody","Benefity i ZFŚS","Total reward statement","Składniki wynagrodzenia","Arkusz podwyżkowy","Kaskada budżetu","Audyt płac","Raporty GPG","Band compliance"]},
+  exp:{name:"Obszar Doświadczeń pracownika",cls:"a-exp",tcls:"t-exp",lc:"var(--green)",tag:"Zwiększ skuteczność każdego działania",
+    desc:"Warstwa, która wzmacnia zaangażowanie bez dodatkowego obciążenia operacyjnego.",
+    mods:["Komunikacja firmowa","Analityka i dashboardy","Raporty krzyżowe","Kafeteria i nagrody","Baza wiedzy"]},
+  baza:{name:"Baza",cls:"a-baza",tcls:"t-baza",lc:"var(--cyan)",tag:"Stabilny fundament klasy enterprise",
+    desc:"Uruchamiasz dowolny moduł bez kompromisów w bezpieczeństwie, integracjach i danych.",
+    mods:["Bezpieczeństwo i uprawnienia (RBAC)","Zgodność i RODO","Anonimizacja","Centrum danych","Integracje (Hub)","Audit log","Pola niestandardowe","Marketplace","ISO 27001:2022"]}
+};
+const SOL={
+ "rotacja-frontline":{icon:"↺",iconBg:"var(--hr)",area:"hr",title:"Zatrzymaj rotację frontline",
+   lead:"Ustandaryzowany onboarding i wczesne sygnały ryzyka, zanim odejście stanie się faktem.",
+   stat:"−10 pp",statLabel:"rotacja doradców, Decathlon (z 44% do 34%)",
+   costBig:"do 40%",cost:"W handlu i usługach wczesna rotacja sięga <b class='hl'>40%</b>, a każde odejście to kilkanaście tysięcy złotych rekrutacji i utraconej produktywności.",
+   pov:"Onboarding to nie checklista. To proces aktywacji — pracownik zostaje, gdy w pierwszych tygodniach czuje, że sobie radzi i że ktoś tego pilnuje.",
+   pillars:[["Szybsza samodzielność","ad hoc wdrożenie i domysły","ścieżka 30-60-90 prowadzi krok po kroku"],["Wczesny sygnał ryzyka","dowiadujesz się na exit interview","alert do managera już w 2. tygodniu"],["HR poza rolą nadzorcy","ręczne pilnowanie zadań","automatyczne przypomnienia i statusy"]],
+   roi:"Przy 500 osobach frontline i rotacji 40% spadek o 10 pp to ok. 50 odejść mniej rocznie — i tyle samo niepowtórzonych rekrutacji.",
+   personas:[["CHRO","Twardy wpływ na rotację i koszt rekrutacji."],["Dyrektor operacyjny","Obsadzone zmiany i krótszy czas do pełnej wydajności."],["HRBP","Mniej ręcznej pracy, więcej czasu na ludzi."]],
+   faq:[["Jak długo trwa wdrożenie?","Wdrażasz etapami — zwykle zaczynasz od jednej roli lub lokalizacji, bez uruchamiania całej platformy naraz."],["Czy zadziała na froncie, bez dostępu do komputera?","Tak — portal pracownika jest mobile-first, bez konieczności logowania do desktopu."],["Czy integruje się z naszym ATS/HRIS?","Tak, synchronizujemy dane pracownika, struktury i zdarzeń z kluczowymi systemami."]],
+   mods:["Onboarding","Zaangażowanie i feedback","Offboarding i retencja"]},
+ "cele-sprzedazowe":{icon:"◎",iconBg:"var(--biznes)",area:"biznes",title:"Dowoź cele sprzedażowe",
+   lead:"Jasne KPI, rywalizacja i rozwój wspierający wynik — codzienne tempo realizacji.",
+   stat:"92,37%",statLabel:"pracowników realizujących min. 100% celów, UPC",
+   costBig:"tylko top",cost:"Cele są jasno zdefiniowane, ale nie stają się codziennym działaniem — klasyczny program angażuje głównie <b class='hl'>10-20% top performerów</b>, a entuzjazm reszty zespołu gaśnie między kampaniami.",
+   pov:"Motywacja działa, gdy staje się nawykiem, nie jednorazowym zrywem. Dlatego osadzamy cele w codziennym rytmie pracy.",
+   pillars:[["Cały zespół w grze","rywalizują tylko liderzy","ligi i pojedynki angażują też środek stawki"],["Tempo realizacji","kwartalne slajdy","postęp KPI widoczny każdego dnia"],["Wiedza tam, gdzie wynik","szkolenia oderwane od celu","mikro-rywalizacje dopięte do KPI"]],
+   roi:"UPC: 92,37% pracowników zrealizowało min. 100% celów. Przewidywalny wynik zamiast zrywów na koniec kwartału.",
+   personas:[["Dyrektor sprzedaży","Wyższa i równiejsza realizacja celów w całym zespole."],["Sales Support / Trade Marketing","Programy, które realnie angażują, nie przepalają budżetu."],["CFO","Przewidywalność wyniku i jasne rozliczenie prowizji."]],
+   faq:[["Czy policzy prowizje i bonusy?","Tak — wbudowane mechanizmy liczą prowizje i bonusy, rozliczenie jest spójne i mierzalne."],["Skąd bierze dane o sprzedaży?","Z integracji z CRM i systemami sprzedażowymi — KPI aktualizują się automatycznie."],["Czy rywalizacja jest uczciwa?","Reguły i scoring konfigurujesz tak, by angażować różne poziomy stawki, nie tylko liderów."]],
+   mods:["Cele i wyniki","Wyzwania i rywalizacja","Liga i Championship","Rozwój wspierający wyniki"]},
+ "jawnosc-plac":{icon:"⚖",iconBg:"var(--pay)",area:"pay",title:"Wdróż jawność wynagrodzeń",isNew:true,
+   lead:"Widełki, audyt płac i raportowanie luki płacowej (GPG) gotowe pod dyrektywę UE 2023/970.",
+   stat:"2023/970",statLabel:"dyrektywa UE o jawności wynagrodzeń — obowiązuje",
+   costBig:"sankcje",cost:"Dyrektywa UE <b class='hl'>2023/970</b> nakłada obowiązek raportowania luki płacowej i transparentnych widełek, a dane płacowe siedzą w arkuszach — bez audytu, kontroli i ścieżki dowodowej.",
+   pov:"Jawność płac to nie ryzyko prawne do przeczekania. To przewaga w rekrutacji i zaufaniu — jeśli zrobisz to pierwszy, świadomie.",
+   pillars:[["Gotowy raport luki (GPG)","ręczne zestawienia w Excelu","raport GPG pod wymogi dyrektywy"],["Spójne widełki","płace ustalane ad hoc","pasma płacowe i band compliance z kontrolą odchyleń"],["Ścieżka audytowa","brak historii decyzji","pełny audit log: kto, co, kiedy"]],
+   roi:"Mniejsze ryzyko sankcji i sporów płacowych, a proces podwyżkowy domknięty w systemie zamiast tygodni w arkuszach.",
+   personas:[["CHRO","Zgodność i transparentna polityka wynagrodzeń."],["CFO","Kontrola budżetu podwyżek i ograniczone ryzyko."],["Dział prawny / Compliance","Dowody i ścieżka audytowa w jednym miejscu."]],
+   faq:[["Czy jest zgodne z polską implementacją dyrektywy?","Projektujemy raportowanie i widełki pod wymogi dyrektywy i jej krajowe wdrożenie."],["Jak chronicie dane płacowe?","Dostęp oparty o role (RBAC), szyfrowanie i audit log — dane widzą tylko uprawnieni."],["Czy podłączycie nasz system kadrowo-płacowy?","Tak, przez Hub integracji — bez podwójnego wprowadzania danych."]],
+   mods:["Składniki wynagrodzenia","Audyt płac","Raporty GPG","Band compliance","Kaskada budżetu"]},
+ "skutecznosc-akcji":{icon:"⚡",iconBg:"var(--exp)",area:"exp",title:"Zwiększ skuteczność akcji firmowych",
+   lead:"Komunikacja, kafeteria i analityka, które przekładają inicjatywy na realny efekt.",
+   stat:"+202%",statLabel:"wzrost wyników sprzedaży w pierwszym sezonie programu, Electrolux",
+   costBig:"giną",cost:"Inicjatywy giną w mailach i czacie, komunikaty nie docierają, a nagrody są oderwane od działań, które realnie napędzają wynik.",
+   pov:"Komunikacja firmowa to nie biuletyn. To mechanizm kierowania uwagą zespołu na to, co teraz najważniejsze.",
+   pillars:[["Komunikat dociera i działa","mail, którego nikt nie czyta","kampania z CTA, terminem i potwierdzeniem odczytu"],["Nagroda wzmacnia właściwe zachowanie","bonus oderwany od akcji","punkty dopięte do celów i szkoleń"],["Widzisz, co działa","zgadywanie","korelacja: komunikacja → aktywność → wynik"]],
+   roi:"Electrolux: +202% wyników sprzedaży w pierwszym sezonie programu — bez dodatkowego obciążenia operacyjnego HR.",
+   personas:[["Internal Comms","Komunikaty, które docierają i są mierzone."],["HR","Zaangażowanie bez ręcznej administracji."],["Dyrektor sprzedaży","Inicjatywy zamienione w wynik."]],
+   faq:[["Jakie kanały dotarcia?","Push, SMS i email z segmentacją odbiorców i potwierdzeniem odczytu."],["Własne nagrody czy gotowa kafeteria?","Oba — dodajesz własne nagrody lub podłączasz istniejącą platformę benefitową."],["Jak mierzycie efekt?","Dashboardy korelują komunikację i akcje z aktywnością oraz wynikiem."]],
+   mods:["Komunikacja firmowa","Kafeteria i nagrody","Analityka i dashboardy"]},
+ "kompetencje-kariera":{icon:"◇",iconBg:"var(--hr)",area:"hr",title:"Zarządzaj talentem i sukcesją",
+   lead:"Macierz 9-box, talent marketplace i ścieżki kariery — rozwijaj i zatrzymuj kluczowych ludzi.",
+   stat:"9-box",statLabel:"macierz talentów: wyniki × potencjał",
+   costBig:"luka sukcesji",cost:"Nie wiesz, kto jest gotowy na kolejną rolę, talenty odchodzą po awans na zewnątrz, a rozwój jest oderwany od ról i potrzeb sukcesyjnych.",
+   pov:"Talent nie zostaje dla benefitu. Zostaje, gdy widzi ścieżkę i realną szansę wewnątrz firmy.",
+   pillars:[["Widzisz talenty i ryzyko","intuicja i Excel","macierz 9-box: wyniki × potencjał"],["Mobilność wewnętrzna","awans tylko z zewnątrz","talent marketplace: role i projekty wewnątrz"],["Rozwój dopięty do roli","szkolenia 'bo wypada'","kompetencje, ścieżki i IDP pod realne luki"]],
+   roi:"Mniejsze ryzyko sukcesyjne, wyższa retencja talentów i szybsze obsadzanie ról z wewnątrz organizacji.",
+   personas:[["CHRO","Zarządzanie talentem, sukcesją i ryzykiem odejść."],["Talent / L&D Manager","Rozwój z mierzalnym wpływem na wynik."],["Manager zespołu","Jasne ścieżki rozwoju i mobilność ludzi."]],
+   faq:[["Jak działa macierz 9-box?","Kalibrujesz ludzi w siatce wyniki × potencjał i podejmujesz decyzje o rozwoju i sukcesji."],["Czym jest talent marketplace?","Wewnętrzną giełdą ról i projektów — pracownik znajduje szansę u Was, zamiast szukać na zewnątrz."],["Integracja z ocenami i LMS?","Tak — 9-box zasilają oceny, a rozwój łączy się ze szkoleniami i Moodle."]],
+   mods:["Macierz 9-box","Talent marketplace","Kompetencje","Ścieżka kariery","Struktura organizacyjna","People Finder"]},
+ "oceny-performance":{icon:"★",iconBg:"var(--biznes)",area:"biznes",title:"Przeprowadź oceny i performance",
+   lead:"Kampanie 360°, kalibracja ocen i plany naprawcze w jednym, spójnym procesie.",
+   stat:"360°",statLabel:"feedback, kalibracja i PIP w jednym procesie",
+   costBig:"chaos",cost:"Oceny okresowe to chaos arkuszy i niespójne standardy — bez kalibracji między managerami i bez ustrukturyzowanych planów naprawczych.",
+   pov:"Ocena bez kalibracji to opinia. Z kalibracją to decyzja, na której można budować podwyżki, awanse i rozwój.",
+   pillars:[["Spójny standard","każdy ocenia po swojemu","kalibracja wyrównuje skalę w całej firmie"],["Feedback z wielu stron","ocena tylko od szefa","kampanie 360° z automatycznymi cyklami"],["Konkretny plan poprawy","rozmowa bez ciągu dalszego","PIP z krokami i terminami"]],
+   roi:"Sprawiedliwsze decyzje o podwyżkach i awansach, mniej sporów i lepsza retencja kluczowych ludzi.",
+   personas:[["CHRO","Spójny, obroniony proces ocen w całej firmie."],["Manager","Łatwiejsze, uczciwe oceny zespołu."],["HRBP","Kalibracja i PIP poukładane procesowo."]],
+   faq:[["Czy 360° jest anonimowe?","Tak, konfigurujesz poziom anonimowości feedbacku."],["Czy ocena łączy się z wynagrodzeniem?","Tak — wynik może zasilać arkusz podwyżkowy w Obszarze Wynagrodzeń."],["Jak wygląda kalibracja?","Wspólne standardy i widok porównawczy wyrównują oceny między managerami."]],
+   mods:["Oceny 360°","Kalibracja ocen","Plany naprawcze (PIP)"]},
+ "baza-wiedzy":{icon:"▤",iconBg:"var(--exp)",area:"exp",title:"Zbuduj bazę wiedzy i compliance szkoleniowy",
+   lead:"Jedno, kontrolowane źródło wiedzy z targetowaniem, wersjonowaniem i recertyfikacją.",
+   stat:"100%",statLabel:"kontrola dostępu, wersji i ukończeń obowiązkowych szkoleń",
+   costBig:"rozsypana",cost:"Wiedza rozsypana po dyskach i mailach, dokumenty nieaktualne, a obowiązkowe certyfikaty wygasają bez kontroli.",
+   pov:"Baza wiedzy to nie archiwum. To narzędzie dostarczania właściwej treści właściwej osobie w odpowiednim momencie.",
+   pillars:[["Jedno źródło prawdy","wiele wersji w mailach","biblioteka z synchronizacją źródeł"],["Treść trafia do właściwych","wszystko dla wszystkich","targetowanie po roli i kontrola dostępu"],["Compliance pod kontrolą","ręczne pilnowanie certów","recertyfikacja i lockouty automatycznie"]],
+   roi:"Mniej ryzyka braku zgodności i mniej czasu traconego na szukanie aktualnych dokumentów.",
+   personas:[["HR / Compliance","Pewność, że obowiązkowe szkolenia są ukończone."],["L&D","Treść uporządkowana i dostępna dla właściwych ról."],["Kierownik zespołu","Wiedza pod ręką, zawsze aktualna."]],
+   faq:[["Wersjonowanie i ochrona dokumentów?","Pełna historia wersji oraz watermark PDF dla wrażliwych materiałów."],["Kontrola dostępu?","Dostęp oparty o role (RBAC) i targetowanie folderów."],["Skąd bierze treści?","Z synchronizacji źródeł i ręcznego dodawania, z audit logiem zmian."]],
+   mods:["Baza wiedzy","Szkolenia i rozwój","Audit log"],preview:true},
+ "total-reward":{icon:"♚",iconBg:"var(--pay)",area:"pay",title:"Pokaż pełną wartość pakietu",
+   lead:"Total reward, kafeteria i ZFŚS w jednym miejscu — pokaż pracownikowi pełną wartość wynagrodzenia.",
+   stat:"Total Reward",statLabel:"pełny obraz wynagrodzenia i benefitów pracownika",
+   costBig:"niewidoczne",cost:"Pracownicy nie znają pełnej wartości pakietu — benefity, ZFŚS i nagrody żyją w osobnych systemach, a HR administruje nimi ręcznie.",
+   pov:"Pracownik docenia tyle, ile widzi. Total reward pokazuje pełną wartość pakietu, nie tylko kwotę na pasku.",
+   pillars:[["Pełny obraz pakietu","tylko pensja na pasku","total reward statement w jednym widoku"],["Wybór po stronie pracownika","HR rozdziela benefity ręcznie","kafeteria za punkty, bez administracji"],["Zgodność i porządek","ZFŚS w osobnym pliku","ZFŚS, benefity i nagrody w jednym systemie"]],
+   roi:"Wyższe postrzeganie wartości wynagrodzenia bez podnoszenia realnego kosztu pakietu.",
+   personas:[["CHRO","Silniejszy employer brand i retencja."],["C&B Manager","Total reward i benefity poukładane w jednym miejscu."],["CFO","Lepszy odbiór pakietu przy tym samym budżecie."]],
+   faq:[["Integracja z platformami benefitowymi?","Tak — podłączasz istniejący ekosystem benefitowy."],["ZFŚS zgodnie z przepisami?","Obsługa funduszu socjalnego zgodnie z polskimi wymogami."],["Własne nagrody?","Dodajesz własne nagrody do puli kafeterii."]],
+   mods:["Kafeteria i nagrody","Benefity i ZFŚS","Składniki wynagrodzenia"]},
+ "zaangazowanie-rywalizacja":{icon:"⚔",iconBg:"var(--biznes)",area:"biznes",title:"Rozkręć zaangażowanie i rywalizację",
+   lead:"Pojedynki, ligi, turnieje i championship — utrzymują tempo i angażują cały zespół, nie tylko liderów.",
+   stat:"cały zespół",statLabel:"w grze, nie tylko top performerzy",
+   costBig:"tylko top",cost:"Klasyczne programy angażują zaledwie <b class='hl'>10-20%</b> top performerów — reszta stawki ich nie dotyczy, a tempo realizacji spada między kampaniami.",
+   pov:"Rywalizacja nie jest gadżetem. To mechanizm utrzymywania tempa i nawyku działania między kwartałami.",
+   pillars:[["Cały zespół w grze","rywalizują tylko liderzy","ligi i turnieje wciągają też środek stawki"],["Tempo między kampaniami","zryw i spadek","ladder i sezony utrzymują rytm działania"],["Wiedza w formie gry","nudne szkolenia","pojedynki na wiedzę wzmacniają kompetencje"]],
+   roi:"Wyższa i równiejsza aktywność w całym zespole — i utrzymane tempo również między kampaniami.",
+   personas:[["Dyrektor sprzedaży","Zaangażowanie całej stawki, nie tylko gwiazd."],["Sales Support / Trade Marketing","Gotowe mechaniki bez ręcznego prowadzenia."],["L&D Manager","Nauka w formie rywalizacji — wyższa frekwencja."]],
+   faq:[["Czy działa poza sprzedażą?","Tak — pojedynki na wiedzę napędzają też onboarding i szkolenia."],["Czy rywalizacja jest uczciwa?","Ligi i poziomy zestawiają porównywalnych — nie tylko najlepszych z najlepszymi."],["Ile pracy wymaga prowadzenie?","Mechaniki są gotowe; reguły, scoring i komunikację automatyzujesz."]],
+   mods:["Pojedynki","Turnieje","Ladder","Liga","Championship","Leaderboard"]},
+ "szkolenia-wydarzenia":{icon:"▦",iconBg:"var(--hr)",area:"hr",title:"Szkól i rozwijaj w skali",
+   lead:"Marketplace szkoleń, akademie, wydarzenia live i webinary z listą oczekujących — w jednym miejscu.",
+   stat:"blended",statLabel:"online, na żywo i webinary w jednej platformie",
+   costBig:"rozproszone",cost:"Szkolenia żyją w wielu narzędziach, frekwencja na wydarzeniach jest przypadkowa, a obowiązkowe certyfikaty wygasają bez kontroli.",
+   pov:"Rozwój w skali to nie więcej szkoleń. To właściwe szkolenie dla właściwej roli — i pewność, że się odbyło.",
+   pillars:[["Wszystko w jednym miejscu","narzędzia rozsypane","marketplace szkoleń, Moodle, seriale i blended"],["Wydarzenia z frekwencją","przypadkowa obecność","wydarzenia live i webinary z waitlist i przypomnieniami"],["Compliance pod kontrolą","ręczne pilnowanie certów","recertyfikacja i lockouty automatycznie"]],
+   roi:"Wyższa frekwencja i ukończenia, mniej narzędzi i mniejsze ryzyko braku zgodności.",
+   personas:[["L&D Manager","Pełen zakres rozwoju w jednym narzędziu."],["HR","Obowiązkowe szkolenia ukończone i udokumentowane."],["Akademia / Trener","Wydarzenia live i webinary z obsługą zapisów."]],
+   faq:[["Wspieracie SCORM/VOD/Moodle?","Tak — online, VOD, SCORM i integracja z Moodle."],["Jak działają wydarzenia live i webinary?","Z zapisami, listą oczekujących i automatycznymi przypomnieniami."],["Compliance szkoleniowy?","Recertyfikacja i lockouty pilnują ważności certyfikatów."]],
+   mods:["Marketplace szkoleń","Integracja Moodle","Wydarzenia live","Webinary + waitlist","Seriale szkoleniowe","Recertyfikacja"]},
+ "budzet-podwyzek":{icon:"▲",iconBg:"var(--pay)",area:"pay",title:"Zaplanuj budżet podwyżek",
+   lead:"Arkusz podwyżkowy i kaskada budżetu — rozdziel podwyżki sprawiedliwie i w ramach budżetu.",
+   stat:"1 arkusz",statLabel:"kaskada budżetu i podwyżki w jednym miejscu",
+   costBig:"Excel",cost:"Proces podwyżkowy żyje w arkuszach krążących mailem — bez kontroli budżetu, spójności i ścieżki audytowej.",
+   pov:"Podwyżki to nie tabelka raz w roku. To proces, który da się rozłożyć kaskadowo i obronić danymi.",
+   pillars:[["Budżet pod kontrolą","arkusze bez limitów","kaskada budżetu z limitami per zespół"],["Decyzje oparte o dane","intuicja","składniki i widełki w kontekście decyzji"],["Spójność i audyt","wersje krążące mailem","jeden proces z pełnym audit logiem"]],
+   roi:"Szybszy, spójny proces podwyżkowy w ramach budżetu — zamiast tygodni uzgodnień w Excelu.",
+   personas:[["CHRO","Spójny, obroniony proces podwyżkowy."],["C&B Manager","Kontrola budżetu i widełek w jednym miejscu."],["CFO","Podwyżki w ramach budżetu, bez niespodzianek."]],
+   faq:[["Jak działa kaskada budżetu?","Rozdzielasz pulę na zespoły z limitami, a menedżerowie planują w ich ramach."],["Integracja z systemem płacowym?","Tak, przez Hub integracji — bez podwójnego wprowadzania."],["Powiązanie z ocenami?","Tak — wynik oceny może zasilać rekomendację podwyżki."]],
+   mods:["Arkusz podwyżkowy","Kaskada budżetu","Składniki wynagrodzenia","Band compliance"]},
+ "analityka-dashboardy":{icon:"▥",iconBg:"var(--exp)",area:"exp",title:"Zobacz wszystko na jednym dashboardzie",
+   lead:"Jeden obraz HR i biznesu — cele, procesy, rozwój i zaangażowanie, z raportami krzyżowymi.",
+   stat:"1 ekran",statLabel:"HR i biznes w jednym widoku, bez przełączania narzędzi",
+   costBig:"silosy",cost:"Dane HR i biznesu siedzą w osobnych narzędziach, raporty robi się ręcznie, a zależności (np. szkolenie → KPI) giną.",
+   pov:"Dashboard nie ma pokazywać wszystkiego. Ma pokazać, co działa, co nie i gdzie rośnie ryzyko — zanim uderzy w wynik.",
+   pillars:[["Jeden obraz organizacji","przełączanie narzędzi","cele, procesy i zaangażowanie na jednym ekranie"],["Zależności widoczne","osobne raporty","raporty krzyżowe: nauka↔KPI, komunikacja↔aktywność"],["Decyzje na czas","raporty po fakcie","sygnały ryzyka, zanim uderzą w wynik"]],
+   roi:"Mniej ręcznego raportowania i szybsze decyzje oparte o aktualne dane HR i biznesu.",
+   personas:[["C-level","Jeden obraz wyników całej organizacji."],["CHRO","Korelacje HR ↔ biznes na wyciągnięcie ręki."],["Manager","Wyniki i ryzyka zespołu w czasie rzeczywistym."]],
+   faq:[["Dashboardy per rola?","Tak — osobne widoki dla C-level, managera i HR."],["Czym są raporty krzyżowe?","Pokazują zależności, np. szkolenie ↔ KPI czy komunikacja ↔ aktywność."],["Eksport i BI?","Tak — eksport, raporty cykliczne oraz API/BI."]],
+   mods:["Analityka i dashboardy","Raporty krzyżowe","Eksport i BI/API"]}
+};
+const NEEDS=[
+ ["Skuteczny preboarding i onboarding","Szybsza produktywność nowych pracowników.","rotacja-frontline"],
+ ["Zarządzanie cyklem życia pracownika","Jeden system od zatrudnienia po offboarding.","kompetencje-kariera"],
+ ["Wzrost wyników sprzedaży","Cele, rywalizacja i rozwój wspierający wynik.","cele-sprzedazowe"],
+ ["Jawność wynagrodzeń i compliance","Gotowość pod dyrektywę UE 2023/970.","jawnosc-plac"],
+ ["Zaangażowanie i doświadczenie pracownika","Komunikacja, kafeteria i analityka.","skutecznosc-akcji"],
+ ["Oceny i rozwój kompetencji","360°, kalibracja, ścieżki kariery, IDP.","oceny-performance"]
+];
+const WHY=[
+ ["Jeden system dla HR i biznesu","Strategia i codzienna praca ludzi są wreszcie spójne — w jednym środowisku i jednym źródle danych."],
+ ["Aktywujemy właściwe działania","Wzmacniamy zachowania, które realnie wpływają na KPI, mechaniką grywalizacji i rywalizacji."],
+ ["Motywacja jako proces, nie zryw","Cele i zadania wbudowane w codzienny workflow utrzymują tempo między kampaniami."],
+ ["Kompleksowe wsparcie end-to-end","Mapujemy priorytety, projektujemy proces i narrację u Twojego boku — nie zostawiamy Cię z samym narzędziem."],
+ ["Bezpieczni i zgodni","ISO 27001:2022, RODO i pełny audit log w standardzie, z kontrolą dostępu opartą o role."],
+ ["Doświadczeni od 2016 roku","Budujemy technologię dla dużych organizacji od lat — z NPS na poziomie 68 i 100+ klientami."]
+];
+const WHY_GENERIC=[
+ ["Dowozimy mierzalne rezultaty","−10 pp rotacji w Decathlon, 92,37% realizacji celów w UPC i +202% sprzedaży w Electrolux."],
+ ["Sprawdzeni w skali enterprise","Zaufały nam Danone, Bosch, Decathlon, T-Mobile, BSH i ponad 100 firm."],
+ ["Modułowi i wdrażani etapami","Zaczynasz od najpilniejszego obszaru, bez rewolucji i wdrażania wszystkiego naraz."]
+];
+const WHY_AREA={
+ hr:[
+  ["Szybsza produktywność","Ustandaryzowany onboarding skraca czas dojścia nowego pracownika do samodzielności."],
+  ["Mniejsza rotacja","Wczesne sygnały ryzyka zamiast exit interview — w Decathlon rotacja spadła o 10 pp."],
+  ["Talent zostaje","Macierz 9-box i talent marketplace pokazują ścieżkę i szansę wewnątrz firmy."]
+ ],
+ biznes:[
+  ["Cały zespół w grze","Ligi i turnieje angażują nie tylko top performerów — w UPC 92,37% realizacji celów."],
+  ["Tempo między kampaniami","Sezony, ladder i pojedynki utrzymują rytm działania przez cały kwartał."],
+  ["Oceny, na których można budować","Kalibracja i 360° zamieniają opinie w spójne decyzje o ludziach."]
+ ],
+ pay:[
+  ["Gotowość na dyrektywę UE","Raporty luki płacowej (GPG) i widełki pod jawność wynagrodzeń 2023/970."],
+  ["Budżet podwyżek pod kontrolą","Kaskada budżetu zamiast arkuszy krążących mailem, z audit logiem."],
+  ["Pełna wartość pakietu","Kafeteria, benefity i ZFŚS w jednym miejscu — pracownik widzi, ile naprawdę dostaje."]
+ ],
+ exp:[
+  ["Komunikat dociera i działa","Kampanie z jasnym CTA i potwierdzeniem odczytu — inicjatywy nie giną w mailach."],
+  ["Nagroda wzmacnia wynik","Punkty i kafeteria dopięte do celów — w Electrolux +202% sprzedaży w sezonie."],
+  ["Jeden obraz organizacji","Analityka i raporty krzyżowe łączą dane HR i biznesu na jednym ekranie."]
+ ],
+ baza:[
+  ["Bezpieczeństwo enterprise","Kontrola dostępu (RBAC), szyfrowanie i norma ISO 27001:2022."],
+  ["Zgodność i RODO","Anonimizacja danych i pełny audit log każdej zmiany."],
+  ["Łatwe integracje","Hub łączy Gamfi z HRIS, ATS i resztą ekosystemu, bez podwójnej pracy."]
+ ]
+};
+const TOPIC={
+ "rotacja-frontline":"Onboarding i retencja",
+ "kompetencje-kariera":"Talent i sukcesja (9-box)",
+ "szkolenia-wydarzenia":"Szkolenia, akademie i wydarzenia",
+ "cele-sprzedazowe":"Cele i wyniki (OKR/KPI)",
+ "oceny-performance":"Oceny i performance (360°, PIP)",
+ "zaangazowanie-rywalizacja":"Grywalizacja i rywalizacja",
+ "jawnosc-plac":"Jawność płac i raporty GPG",
+ "total-reward":"Kafeteria, benefity i ZFŚS",
+ "budzet-podwyzek":"Budżet i arkusz podwyżek",
+ "skutecznosc-akcji":"Komunikacja firmowa i kafeteria",
+ "baza-wiedzy":"Baza wiedzy",
+ "analityka-dashboardy":"Analityka i dashboardy"
+};
+const DOCS=[
+ ["Typy i struktury włosa — diagnostyka","pdf","Włosy i Stylizacja","Otwarty","Karolina Mazur",false],
+ ["Dobór szamponu i odżywki do typu włosa","pdf","Włosy i Stylizacja","Otwarty","Karolina Mazur",false],
+ ["Dobór koloru do karnacji — kolorystyka sezonowa","pdf","Makijaż i Beauty","Otwarty","Ewelina Dąbrowska",true],
+ ["Cellulit i rozstępy — kuracje z drogerii","pdf","Pielęgnacja Ciała i SPA","Otwarty","Magdalena Wiśniewska",false],
+ ["Podręcznik pracownika 2026","pdf","Akademia Drogistów","Otwarty","Dział HR",true],
+ ["Przewodnik po składnikach INCI","pdf","Kosmetologia podstawowa","Niedostępny","dr Anna Kołodziejczak",true],
+ ["Koloryzacja włosów — podstawy i bezpieczeństwo","video","Włosy i Stylizacja","Targetowany","Karolina Mazur",false],
+ ["Produkty premium vs. budżetowe","pdf","Zaawansowane Doradztwo","Targetowany","Joanna Lewandowska",true],
+ ["Pielęgnacja skóry głowy","pdf","Włosy i Stylizacja","Otwarty","Karolina Mazur",false],
+ ["Pielęgnacja cery tłustej i trądzikowej","pdf","Pielęgnacja Twarzy","Otwarty","dr Anna Kołodziejczak",false],
+ ["Retinol, AHA, BHA — działanie i stosowanie","pdf","Składniki Aktywne","Otwarty","dr Anna Kołodziejczak",false],
+ ["Filtry UV — typy i skuteczna ochrona","pdf","Składniki Aktywne","Niedostępny","Zespół Akademii",true],
+ ["Jak doradzać klientce w drogerii","pdf","Obsługa klienta","Otwarty","Joanna Lewandowska",false],
+ ["Najczęstsze pytania klientów — Q&A","docx","Obsługa klienta","Otwarty","Joanna Lewandowska",false],
+ ["Słowniczek terminów dermatologicznych","pdf","Kosmetologia podstawowa","Targetowany","dr Anna Kołodziejczak",false],
+ ["Techniki aplikacji podkładu i bazy","video","Makijaż i Beauty","Niedostępny","Zespół Akademii",false],
+ ["Rutyna pielęgnacyjna AM/PM — schematy","docx","Pielęgnacja Twarzy","Niedostępny","Magdalena Wiśniewska",true],
+ ["Makijaż okolicznościowy — ślubny, wieczorowy","pptx","Makijaż i Beauty","Otwarty","Ewelina Dąbrowska",false]
+];
+let pState={folder:"Wszystkie dokumenty",status:"wszystkie",q:""};
+
+function solKeysByArea(a){return Object.keys(SOL).filter(k=>SOL[k].area===a);}
+function solCard(key,mode){const s=SOL[key];const a=AREAS[s.area];
+ var head=(mode==='obszar'&&TOPIC[key])?TOPIC[key]:s.title;
+ var tag=(mode==='obszar')?'':'<div class="area-tag" style="color:'+a.lc+'">'+a.name+'</div>';
+ return '<a class="ocard" href="#/r/'+key+'">'+(s.isNew?'<span class="badge-new">Pilne 2026</span>':'')+
+  '<div class="ic" style="background:'+s.iconBg+'">'+s.icon+'</div>'+tag+
+  '<h3>'+head+'</h3><p>'+s.lead+'</p>'+
+  '<div class="stat">'+s.stat+'<small>'+s.statLabel+'</small></div>'+
+  '<span class="link">Zobacz rozwiązanie →</span></a>';}
+function areaCard(key){const a=AREAS[key];const cls=key==='baza'?'area '+a.cls+' full':'area '+a.cls;
+ return '<a class="'+cls+'" href="#/o/'+key+'"><p class="label" style="color:'+a.lc+'">'+a.name+(a.isNew?' <span style="color:var(--orange)">— nowość</span>':'')+'</p>'+
+  '<h3>'+a.tag+'</h3><p>'+a.desc+'</p><div class="mods">'+a.mods.map(m=>'<span class="mod">'+m+'</span>').join('')+'</div></a>';}
+function whyGamfi(area){
+ var extra=(area&&WHY_AREA[area])?WHY_AREA[area]:WHY_GENERIC;
+ var pts=WHY.concat(extra);
+ var sub=(area&&AREAS[area])?('Dlaczego Gamfi w obszarze: '+AREAS[area].name.replace('Obszar ','')):'Dziewięć powodów, dla których to działa';
+ return '<section class="block wrap"><div class="whybox"><p class="label">Dlaczego Gamfi?</p>'+
+  '<h2 style="font-size:30px;font-weight:700;max-width:680px">'+sub+'</h2>'+
+  '<div class="whygrid">'+pts.map(function(w,i){return '<div class="whyitem"><div class="whyn">'+(i+1)+'</div><div><b>'+w[0]+'</b><p>'+w[1]+'</p></div></div>';}).join('')+'</div></div></section>';
+}
+function exploreCard(key){const a=AREAS[key];
+ return '<a class="ocard explore '+a.cls+'" href="#/o/'+key+'"><div class="ic">→</div>'+
+  '<div class="area-tag" style="color:'+a.lc+'">'+a.name+'</div>'+
+  '<h3>Poznaj cały obszar</h3><p>Wszystkie moduły i rozwiązania w tym obszarze — '+a.mods.length+' modułów.</p>'+
+  '<span class="link">Przejdź do obszaru →</span></a>';}
+function areaTile(key){const a=AREAS[key];
+ return '<a class="tile '+a.tcls+'" href="#/o/'+key+'">'+(a.isNew?'<span class="newdot">NOWE</span>':'')+
+  '<div class="tn">'+a.name.replace(' · Total Reward','')+'</div><div class="td">'+a.tag+'</div>'+
+  '<div class="tc">'+a.mods.length+' modułów →</div></a>';}
+
+function renderExplorer(elId,mode){
+ const el=document.getElementById(elId);if(!el)return;
+ if(mode==='cel'){el.innerHTML='<div class="grid-3">'+Object.keys(SOL).map(function(k){return solCard(k,'cel');}).join('')+'</div>';}
+ else{el.innerHTML=AREA_ORDER.filter(a=>solKeysByArea(a).length).map(a=>{
+   const ks=solKeysByArea(a);
+   return '<div class="group-head"><h3 style="color:'+AREAS[a].lc+'">'+AREAS[a].name+'</h3><span>'+ks.length+' rozwiązań · '+AREAS[a].mods.length+' modułów</span><a class="gl" href="#/o/'+a+'">Zobacz obszar →</a></div>'+
+     '<div class="grid-3">'+ks.map(function(k){return solCard(k,'obszar');}).join('')+'</div>';}).join('');}
+}
+function wireToggle(obId,celId,elId){
+ const ob=document.getElementById(obId),ce=document.getElementById(celId);
+ if(!ob)return;
+ ob.onclick=()=>{ob.classList.add('active');ce.classList.remove('active');renderExplorer(elId,'obszar');};
+ ce.onclick=()=>{ce.classList.add('active');ob.classList.remove('active');renderExplorer(elId,'cel');};
+}
+
+function renderStatic(){
+ document.getElementById('area-tiles').innerHTML=AREA_ORDER.map(areaTile).join('');
+ document.getElementById('home-areas').innerHTML=AREA_ORDER.map(areaCard).join('');
+ document.getElementById('all-areas').innerHTML=AREA_ORDER.map(areaCard).join('');
+ document.getElementById('needs-list').innerHTML=NEEDS.map(n=>'<a class="ocard" href="#/r/'+n[2]+'"><h3>'+n[0]+'</h3><p>'+n[1]+'</p><span class="link">Zobacz →</span></a>').join('');
+ document.getElementById('foot-areas').innerHTML=AREA_ORDER.map(k=>'<li><a href="#/o/'+k+'">'+AREAS[k].name+'</a></li>').join('');
+ document.getElementById('foot-solutions').innerHTML=['rotacja-frontline','cele-sprzedazowe','jawnosc-plac','total-reward','kompetencje-kariera','oceny-performance'].map(k=>'<li><a href="#/r/'+k+'">'+(TOPIC[k]||SOL[k].title)+'</a></li>').join('');
+ var wh=document.getElementById('why-home');if(wh)wh.innerHTML=whyGamfi();
+ var wd=document.getElementById('why-dlaczego');if(wd)wd.innerHTML=whyGamfi();
+ renderExplorer('explorer','obszar');renderExplorer('explorer2','obszar');
+ wireToggle('tg-obszar','tg-cel','explorer');wireToggle('tg2-obszar','tg2-cel','explorer2');
+}
+
+function ctaHTML(){return document.getElementById('global-cta').innerHTML;}
+
+function renderSolution(key){
+ const s=SOL[key];if(!s){location.hash='#/rozwiazania';return;}
+ const a=AREAS[s.area];
+ const related=solKeysByArea(s.area).filter(k=>k!==key).slice(0,3);
+ var html='<div class="wrap crumb"><a href="#/">Start</a> / <a href="#/rozwiazania">Rozwiązania</a> / <a href="#/o/'+s.area+'">'+a.name+'</a> / '+s.title+'</div>';
+ html+='<section class="det-hero wrap"><p class="label" style="color:'+a.lc+'">'+(s.isNew?'Nowość · ':'')+a.name+'</p><h1>'+s.title+'</h1><p class="lead">'+s.lead+'</p>'+
+   '<div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap"><a href="#/cennik" class="btn btn-primary">Umów spotkanie demo</a><a href="#/o/'+s.area+'" class="btn btn-ghost">Zobacz '+a.name+'</a>'+(s.preview?'<a href="#/produkt/baza-wiedzy" class="btn btn-cyan">Zobacz podgląd ekranu →</a>':'')+'</div></section>';
+ // cost
+ html+='<section class="wrap vsec cost"><p class="label">Rachunek problemu</p><p class="coststmt">'+s.cost+'</p></section>';
+ // pov
+ html+='<section class="wrap vsec"><p class="label">Punkt widzenia</p><div class="pov"><p>'+s.pov+'</p></div></section>';
+ // pillars
+ html+='<section class="wrap vsec"><p class="label">Co zyskujesz</p><div class="pillars">'+s.pillars.map(p=>
+   '<div class="pillar"><h4>'+p[0]+'</h4><div class="ba"><span class="before">'+p[1]+'</span></div><div class="ba"><span class="arrow">→</span><span class="after">'+p[2]+'</span></div></div>').join('')+'</div></section>';
+ // proof + business case + modules
+ html+='<section class="wrap vsec"><div class="split"><div>'+
+   '<p class="label">Business case</p><p style="font-size:17px;color:#333;max-width:620px">'+s.roi+'</p>'+
+   '<div class="panel" style="margin-top:18px"><h4 style="font-size:16px;margin-bottom:10px">Moduły w tym rozwiązaniu</h4><div class="chips">'+s.mods.map(m=>'<span class="chip">'+m+'</span>').join('')+'</div></div></div>'+
+   '<div><div class="aside-stat"><div class="n">'+s.stat+'</div><div class="t">'+s.statLabel+'</div></div></div></div></section>';
+ // personas
+ html+='<section class="wrap vsec"><p class="label">Dla kogo</p><div class="personas">'+s.personas.map(p=>'<div class="persona"><b>'+p[0]+'</b><p>'+p[1]+'</p></div>').join('')+'</div></section>';
+ // faq
+ html+='<section class="wrap vsec"><p class="label">Obawy i pytania</p>'+s.faq.map(f=>'<details class="faq"><summary>'+f[0]+'</summary><div class="a">'+f[1]+'</div></details>').join('')+'</section>';
+ // related
+ if(related.length){html+='<section class="block wrap" style="padding-top:30px"><div class="group-head"><h3 style="color:'+a.lc+'">Powiązane w obszarze '+a.name+'</h3></div><div class="grid-3">'+related.map(function(k){return solCard(k,'cel');}).join('')+'</div></section>';}
+ html+=whyGamfi(s.area);
+ html+='<section class="block wrap" style="padding-top:0"><div class="final">'+ctaHTML()+'</div></section>';
+ document.getElementById('detail-content').innerHTML=html;
+}
+function renderArea(key){
+ const a=AREAS[key];if(!a){location.hash='#/platforma';return;}
+ const ks=solKeysByArea(key);
+ var html='<div class="wrap crumb"><a href="#/">Start</a> / <a href="#/platforma">Platforma</a> / '+a.name+'</div>';
+ html+='<section class="det-hero wrap"><p class="label" style="color:'+a.lc+'">'+a.name+(a.isNew?' · nowość':'')+'</p><h1>'+a.tag+'</h1><p class="lead">'+a.desc+'</p>'+
+   '<div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap"><a href="#/cennik" class="btn btn-primary">Umów spotkanie demo</a><a href="#/platforma" class="btn btn-ghost">Wszystkie obszary</a>'+(key==='exp'?'<a href="#/produkt/baza-wiedzy" class="btn btn-cyan">Podgląd: Baza wiedzy →</a>':'')+'</div></section>';
+ html+='<section class="block wrap" style="padding-top:26px"><div class="'+a.cls+'" style="border-radius:16px;padding:30px"><p class="label" style="color:'+a.lc+'">Moduły</p><div class="mods">'+a.mods.map(m=>'<span class="mod">'+m+'</span>').join('')+'</div></div></section>';
+ if(ks.length){html+='<section class="block wrap" style="padding-top:0"><div class="group-head"><h3 style="color:'+a.lc+'">Co możesz osiągnąć</h3><span>'+ks.length+' rozwiązań</span></div><div class="grid-3">'+ks.map(function(k){return solCard(k,'cel');}).join('')+'</div></section>';}
+ html+=whyGamfi(key);
+ html+='<section class="block wrap" style="padding-top:0"><div class="final">'+ctaHTML()+'</div></section>';
+ document.getElementById('detail-content').innerHTML=html;
+}
+
+/* product demo */
+function badge(st){if(st==='Otwarty')return '<span class="badge b-open">Otwarty</span>';if(st==='Targetowany')return '<span class="badge b-target">Targetowany</span>';return '<span class="badge b-na">Niedostępny</span>';}
+function buildFolders(){const c={};DOCS.forEach(d=>c[d[2]]=(c[d[2]]||0)+1);const fs=["Wszystkie dokumenty"].concat(Object.keys(c).sort());
+ document.getElementById('folderList').innerHTML=fs.map(f=>{const n=f==="Wszystkie dokumenty"?DOCS.length:c[f];return '<button class="fitem'+(pState.folder===f?' active':'')+'" data-folder="'+f+'">'+f+'<span class="cnt">'+n+'</span></button>';}).join('');
+ const sts=["wszystkie","Otwarty","Targetowany","Niedostępny"];
+ document.getElementById('statusFilter').innerHTML=sts.map(s=>'<button class="stbtn'+(pState.status===s?' active':'')+'" data-status="'+s+'">'+(s==='wszystkie'?'Status: wszystkie':s)+'</button>').join('');}
+function renderDocs(){const rows=DOCS.filter(d=>{if(pState.folder!=="Wszystkie dokumenty"&&d[2]!==pState.folder)return false;if(pState.status!=="wszystkie"&&d[3]!==pState.status)return false;if(pState.q&&!d[0].toLowerCase().includes(pState.q.toLowerCase()))return false;return true;});
+ const tb=document.getElementById('docRows');
+ if(!rows.length){tb.innerHTML='<tr><td colspan="5"><div class="prodempty">Brak dokumentów dla wybranych filtrów.</div></td></tr>';}
+ else{tb.innerHTML=rows.map(d=>'<tr><td class="tname">'+d[0]+(d[5]?'<span class="sync">SYNC</span>':'')+'</td><td><span class="ttype">'+d[1]+'</span></td><td>'+d[2]+'</td><td>'+badge(d[3])+'</td><td>'+d[4]+'</td></tr>').join('');}
+ document.getElementById('docCount').textContent=rows.length+' z '+DOCS.length+' dokumentów';}
+function initProduct(){buildFolders();renderDocs();
+ document.getElementById('folderList').onclick=e=>{const b=e.target.closest('.fitem');if(!b)return;pState.folder=b.dataset.folder;buildFolders();renderDocs();};
+ document.getElementById('statusFilter').onclick=e=>{const b=e.target.closest('.stbtn');if(!b)return;pState.status=b.dataset.status;buildFolders();renderDocs();};
+ const si=document.getElementById('docSearch');si.value=pState.q;si.oninput=e=>{pState.q=e.target.value;renderDocs();};}
+
+function setNav(seg){document.querySelectorAll('.navlinks a').forEach(a=>a.classList.remove('active'));
+ const map={'rozwiazania':'rozwiazania','r':'rozwiazania','platforma':'platforma','o':'platforma','dlaczego':'dlaczego','cennik':'cennik'};
+ const k=map[seg];if(k){const el=document.querySelector('.navlinks a[data-nav="'+k+'"]');if(el)el.classList.add('active');}
+ if((location.hash||'').indexOf('jawnosc-plac')>-1){const p=document.querySelector('.navlinks a[data-nav="pay"]');if(p)p.classList.add('active');}}
+function show(id){document.querySelectorAll('.view').forEach(v=>v.classList.remove('active'));const el=document.getElementById(id);if(el)el.classList.add('active');
+ document.getElementById('global-cta').style.display=(id==='v-detail')?'none':'block';}
+function router(){const h=(location.hash||'#/').replace(/^#\//,'');const p=h.split('/').filter(Boolean);window.scrollTo(0,0);
+ if(p.length===0){show('v-home');setNav('');}
+ else if(p[0]==='rozwiazania'){show('v-rozwiazania');setNav('rozwiazania');}
+ else if(p[0]==='platforma'){show('v-platforma');setNav('platforma');}
+ else if(p[0]==='dlaczego'){show('v-dlaczego');setNav('dlaczego');}
+ else if(p[0]==='cennik'){show('v-cennik');setNav('cennik');}
+ else if(p[0]==='r'){renderSolution(p[1]);show('v-detail');setNav('r');}
+ else if(p[0]==='o'){renderArea(p[1]);show('v-detail');setNav('o');}
+ else if(p[0]==='produkt'){show('v-produkt-baza');setNav('platforma');initProduct();}
+ else{show('v-home');setNav('');}}
+/* ---------------- Gamfi AI (atrapa wizualna) ---------------- */
+var AI_SUGGEST=["Jak ograniczyć rotację frontline?","Jak przygotować się na jawność wynagrodzeń?","Jak dowieźć cele sprzedażowe?","Jak rozwijać talenty i sukcesję?"];
+function aiMatch(q){q=(q||'').toLowerCase();var m=[
+ [/rotacj|frontline|onboard|retencj/,'rotacja-frontline'],
+ [/jawno|płac|plac|gpg|wynagrodz|widełk/,'jawnosc-plac'],
+ [/sprzeda|cele|target|kpi|wynik/,'cele-sprzedazowe'],
+ [/szkoleni|rozw[oó]|akademi|webinar|wydarzeni|moodle/,'szkolenia-wydarzenia'],
+ [/talent|9.?box|sukces|karier|kompeten/,'kompetencje-kariera'],
+ [/kafeteri|benefit|zfśśs|zfss|total reward|nagrod/,'total-reward'],
+ [/grywaliz|rywaliz|liga|turniej|pojedyn|championship/,'zaangazowanie-rywalizacja'],
+ [/wiedz|dokument|certyfik/,'baza-wiedzy'],
+ [/ocen|360|kalibracj|performance|pip/,'oceny-performance'],
+ [/budżet|budzet|podwyż|podwyz/,'budzet-podwyzek'],
+ [/dashboard|analit|raport/,'analityka-dashboardy'],
+ [/komunikac|zaangażow|zaangazow/,'skutecznosc-akcji']];
+ for(var i=0;i<m.length;i++){if(m[i][0].test(q))return m[i][1];}return null;}
+function aiRespond(q){var k=aiMatch(q);
+ if(k&&SOL[k])return {txt:'Na podstawie Twojego pytania to rozwiązanie zadresuje ten cel najlepiej. '+SOL[k].lead,rec:k};
+ return {txt:'Gamfi People Platform łączy HR i biznes w jednym systemie. Powiedz, jaki wynik chcesz osiągnąć — albo wskaż obszar, a podpowiem właściwe rozwiązanie.',rec:null};}
+function aiGreet(){document.getElementById('aiBody').innerHTML=
+ '<div class="ai-msg ai-bot">Cześć! Jestem <b>Gamfi AI</b>. Powiedz, jaki wynik chcesz osiągnąć, a wskażę Ci właściwe rozwiązanie i obszar.</div>'+
+ '<div class="ai-suggest">'+AI_SUGGEST.map(function(s){return '<button class="ai-chip" data-q="'+s+'">'+s+'</button>';}).join('')+'</div>';}
+function aiAsk(text){if(!text)return;var b=document.getElementById('aiBody');
+ b.insertAdjacentHTML('beforeend','<div class="ai-msg ai-user">'+text+'</div>');
+ b.insertAdjacentHTML('beforeend','<div class="ai-msg ai-bot ai-typing" id="aiTip"><span></span><span></span><span></span></div>');
+ b.scrollTop=b.scrollHeight;
+ setTimeout(function(){var t=document.getElementById('aiTip');if(t)t.remove();
+  var r=aiRespond(text);var html='<div class="ai-msg ai-bot">'+r.txt;
+  if(r.rec){var s=SOL[r.rec];html+='<a class="ai-rec" href="#/r/'+r.rec+'"><b>'+s.title+'</b><br><span style="font-size:12.5px;color:var(--muted)">'+(TOPIC[r.rec]||'')+'</span><span class="go">Otwórz rozwiązanie →</span></a>';}
+  html+='</div>';b.insertAdjacentHTML('beforeend',html);b.scrollTop=b.scrollHeight;},750);}
+function initAI(){var fab=document.getElementById('aiFab'),nav=document.getElementById('aiNav'),hb=document.getElementById('aiHeroBadge'),back=document.getElementById('aiBack'),dr=document.getElementById('aiDrawer'),cl=document.getElementById('aiClose'),inp=document.getElementById('aiInput'),snd=document.getElementById('aiSend'),body=document.getElementById('aiBody');
+ function open(){back.classList.add('open');dr.classList.add('open');if(!body.dataset.init){aiGreet();body.dataset.init='1';}setTimeout(function(){inp.focus();},220);}
+ function close(){back.classList.remove('open');dr.classList.remove('open');}
+ if(fab)fab.onclick=open;if(nav)nav.onclick=open;if(hb)hb.onclick=open;if(cl)cl.onclick=close;if(back)back.onclick=close;
+ function send(){var v=inp.value.trim();if(v){aiAsk(v);inp.value='';}}
+ if(snd)snd.onclick=send;
+ if(inp)inp.addEventListener('keydown',function(e){if(e.key==='Enter')send();});
+ if(body)body.addEventListener('click',function(e){var c=e.target.closest('.ai-chip');if(c){aiAsk(c.getAttribute('data-q'));return;}var a=e.target.closest('a[href^="#/"]');if(a){close();}});}
+
+renderStatic();
+window.addEventListener('hashchange',router);
+window.addEventListener('load',router);
+router();
+initAI();
+</script>
+</body>
+</html>
